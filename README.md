@@ -25,8 +25,7 @@
 |---:|---:|---:|---:|---:|---:|
 | 569 | 24.6 万 | 437 | 120 | 83 | 138 |
 
-- 开本 185 mm × 260 mm（16 开），提供成品 PDF 与可编辑 Word 两种版本
-- 公式为 **Word 原生 OMML**，在 Word 中可直接编辑
+- 开本 185 mm × 260 mm（16 开），成品 PDF 569 页
 - 全部插图由脚本参数化计算生成，书中数据与图形可复现
 - 全书使用统一算例集（算例 A～E）与统一的符号表、术语中英对照表
 - 参考文献 138 条，按章末 GB/T 7714-2015 顺序编码制编号
@@ -78,7 +77,6 @@
 | 文件 | 说明 |
 | --- | --- |
 | [压缩机数值模拟方法_孙崇洲_AI_2026-12.pdf](压缩机数值模拟方法_孙崇洲_AI_2026-12.pdf) | 成品排版稿，569 页，16 开，带版权水印与权限保护 |
-| [压缩机数值模拟方法_孙崇洲_AI_2026-12.docx](压缩机数值模拟方法_孙崇洲_AI_2026-12.docx) | 可编辑 Word 版，公式为原生 OMML |
 
 ## 关于 AI 的参与
 
@@ -103,4 +101,4 @@ A reference work on numerical methods for compressors. Organized by machine type
 - Cross-cutting physics and engineering: leakage and lubrication, heat transfer and thermal deformation, aeroacoustics and vibration, multi-objective optimization, surrogate models and digital twins
 - Four appendices: fluid property data (CoolProp), profile equations, case-parameter templates, bilingual glossary
 
-This repository hosts the PDF and editable DOCX versions. © 2026 Chongzhou Sun & AI. All rights reserved.
+This repository hosts the PDF version. © 2026 Chongzhou Sun & AI. All rights reserved.
